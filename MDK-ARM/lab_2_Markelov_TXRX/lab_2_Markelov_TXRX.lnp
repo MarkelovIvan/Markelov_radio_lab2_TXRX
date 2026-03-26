@@ -1,0 +1,24 @@
+--cpu=Cortex-M4.fp.sp
+"lab_2_markelov_txrx\startup_stm32f411xe.o"
+"lab_2_markelov_txrx\main.o"
+"lab_2_markelov_txrx\stm32f4xx_it.o"
+"lab_2_markelov_txrx\stm32f4xx_hal_msp.o"
+"lab_2_markelov_txrx\stm32f4xx_hal_uart.o"
+"lab_2_markelov_txrx\stm32f4xx_hal_rcc.o"
+"lab_2_markelov_txrx\stm32f4xx_hal_rcc_ex.o"
+"lab_2_markelov_txrx\stm32f4xx_hal_flash.o"
+"lab_2_markelov_txrx\stm32f4xx_hal_flash_ex.o"
+"lab_2_markelov_txrx\stm32f4xx_hal_flash_ramfunc.o"
+"lab_2_markelov_txrx\stm32f4xx_hal_gpio.o"
+"lab_2_markelov_txrx\stm32f4xx_hal_dma_ex.o"
+"lab_2_markelov_txrx\stm32f4xx_hal_dma.o"
+"lab_2_markelov_txrx\stm32f4xx_hal_pwr.o"
+"lab_2_markelov_txrx\stm32f4xx_hal_pwr_ex.o"
+"lab_2_markelov_txrx\stm32f4xx_hal_cortex.o"
+"lab_2_markelov_txrx\stm32f4xx_hal.o"
+"lab_2_markelov_txrx\stm32f4xx_hal_exti.o"
+"lab_2_markelov_txrx\system_stm32f4xx.o"
+--strict --scatter "lab_2_Markelov_TXRX\lab_2_Markelov_TXRX.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "lab_2_Markelov_TXRX.map" -o lab_2_Markelov_TXRX\lab_2_Markelov_TXRX.axf
